@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0318-maximum-product-of-word-lengths](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0318-maximum-product-of-word-lengths) |
+| [0605-can-place-flowers](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0724-find-pivot-index) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0605-can-place-flowers](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0605-can-place-flowers) |
 ## Quicksort
 |  |
 | ------- |
