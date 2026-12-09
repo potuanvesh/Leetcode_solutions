@@ -1,6 +1,5 @@
 class Solution:
-    def minSubArrayLen(self, target: int, nums: List[int]) -> int:
-
+    def minSubArrayLen(self, target: int, nums: list[int]) -> int:
         left = 0
         total = 0
         ans = float('inf')
@@ -17,3 +16,5 @@ class Solution:
             return 0
 
         return ans
+
+        
