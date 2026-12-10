@@ -6,4 +6,3 @@ class Solution(object):
             current_sum=max(nums[i],current_sum+nums[i])
             max_sum=max(current_sum,max_sum)
          return max_sum
-        
