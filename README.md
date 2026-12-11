@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/potuanvesh/Leetcode_solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/potuanvesh/Leetcode_solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2678-number-of-senior-citizens](https://github.com/potuanvesh/Leetcode_solutions/tree/master/2678-number-of-senior-citizens) |
+| [3210-find-the-encrypted-string](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3210-find-the-encrypted-string) |
 ## Bracket Sequences
 |  |
 | ------- |
