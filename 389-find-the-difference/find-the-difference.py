@@ -1,5 +1,5 @@
-class Solution(object):
-    def findTheDifference(self, s, t):
+class Solution:
+    def findTheDifference(self, s: str, t: str) -> str:
         count = {}
 
         for i in s:
@@ -16,3 +16,4 @@ class Solution(object):
                     return i
             else:
                 return i
+        
