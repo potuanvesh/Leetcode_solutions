@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0443-string-compression) |
 | [0633-sum-of-square-numbers](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0633-sum-of-square-numbers) |
 | [0844-backspace-string-compare](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0844-backspace-string-compare) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/potuanvesh/Leetcode_solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0434-number-of-segments-in-a-string) |
+| [0443-string-compression](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0443-string-compression) |
 | [0709-to-lower-case](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0796-rotate-string) |
