@@ -5,14 +5,10 @@
 #         self.next = next
 class Solution:
     def middleNode(self, head: ListNode | None) -> ListNode | None:
-        temp=head
-        count=0
-        while temp:
-            temp=temp.next
-            count=count+1
-        mid_value=count//2
-        temp=head
-        for _ in range(mid_value):
-            temp=temp.next
-        return temp
+        slow=head
+        fast=head
+        while fast and fast.next:
+            slow=slow.next
+            fast=fast.next.next
+        return slow
         
