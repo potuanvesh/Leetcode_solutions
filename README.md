@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0326-power-of-three](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0326-power-of-three) |
 ## Binary Search
 |  |
@@ -322,4 +323,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0918-maximum-sum-circular-subarray) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
