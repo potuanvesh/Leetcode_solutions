@@ -8,7 +8,7 @@ class Solution:
 
             a=[]
             for i in range(len(word)):
-                if word[i]==ch:
+                if word[i] in ch:
                     b= i
                     break
             p=word[0:b+1][::-1]
