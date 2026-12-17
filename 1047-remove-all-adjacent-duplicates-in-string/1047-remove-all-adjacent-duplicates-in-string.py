@@ -1,10 +1,10 @@
 class Solution:
     def removeDuplicates(self, s: str) -> str:
-        si=[]
+        stack=[]
         for i in s:
-            if not si or si[-1]!=i:
-                si.append(i)
+            if not stack or stack[-1]!=i:
+                stack.append(i)
             else:
-                si.pop()
-        return "".join(si)
+                stack.pop()
+        return "".join(stack)
         
