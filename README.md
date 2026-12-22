@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2490-circular-sentence](https://github.com/potuanvesh/Leetcode_solutions/tree/master/2490-circular-sentence) |
 | [2678-number-of-senior-citizens](https://github.com/potuanvesh/Leetcode_solutions/tree/master/2678-number-of-senior-citizens) |
 | [3210-find-the-encrypted-string](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3210-find-the-encrypted-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/potuanvesh/Leetcode_solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/potuanvesh/Leetcode_solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0645-set-mismatch) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/potuanvesh/Leetcode_solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3467-transform-array-by-parity](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3731-find-missing-elements) |
 ## Counting
 |  |
@@ -268,11 +271,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0169-majority-element) |
 | [1189-maximum-number-of-balloons](https://github.com/potuanvesh/Leetcode_solutions/tree/master/1189-maximum-number-of-balloons) |
 | [3467-transform-array-by-parity](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0605-can-place-flowers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
