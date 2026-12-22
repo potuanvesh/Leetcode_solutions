@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0682-baseball-game) |
+| [0695-max-area-of-island](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0695-max-area-of-island) |
 | [0724-find-pivot-index](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0733-flood-fill) |
 | [0908-smallest-range-i](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0908-smallest-range-i) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/potuanvesh/Leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/potuanvesh/Leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0210-course-schedule-ii) |
 | [0543-diameter-of-binary-tree](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0841-keys-and-rooms) |
@@ -454,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0841-keys-and-rooms) |
@@ -463,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/potuanvesh/Leetcode_solutions/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/potuanvesh/Leetcode_solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
